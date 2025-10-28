@@ -1,7 +1,10 @@
 {
-	"name": "remote-mcp-server-authless",
+	"name": "@iflow-mcp/currency-conversion-mcp",
 	"version": "0.0.0",
-	"private": true,
+	"type": "module",
+	"bin": {
+		"currency-conversion-mcp": "./dist/mcp-server.js"
+	},
 	"scripts": {
 		"deploy": "wrangler deploy",
 		"dev": "wrangler dev",
